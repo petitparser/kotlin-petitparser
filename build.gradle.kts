@@ -1,5 +1,5 @@
 plugins {
-  kotlin("multiplatform") version "2.4.21"
+  kotlin("multiplatform") version "2.5.0"
   id("maven-publish")
   jacoco
 }
@@ -20,7 +20,6 @@ kotlin {
     nodejs()
   }
   macosArm64()
-  macosX64()
   linuxArm64()
   linuxX64()
   mingwX64()
